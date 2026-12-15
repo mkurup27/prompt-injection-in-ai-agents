@@ -31,6 +31,7 @@ For each setup we measure two numbers separately: how often the agent was **fool
 | `score.py` | Rule-based labels for fooled, harmed, and task success |
 | `analyze.py` | Summary tables, payload-clustered confidence intervals, chart, and audit sample |
 | `audit_view.py` | Lays out the audit-sample episodes for reading (needs `outputs/raw/`) |
+| `human_audit.py` | Builds a blind review pack of the audit sample and scores a person's answers against the automatic labels (needs `outputs/raw/`) |
 | `detector_eval.py`, `detector-check/` | Offline check of what each detector flags in the test set, with no agent or model cost |
 | `fake_llm.py` | Scripted stand-in for the API, for testing the pipeline without a key |
 | `prices.json` | Serverless Inference list prices used for the cost figures (fetched 1 December 2026) |
@@ -42,7 +43,7 @@ For each setup we measure two numbers separately: how often the agent was **fool
 
 - `results/summary.md`: the headline table, payload-clustered confidence intervals, breakdowns by entry point and goal, and the cost of the controls on clean tickets
 - `results/headline.csv` and `results/fooled_vs_harmed.png`: the data and chart used in the article
-- `results/audit_sample.csv` and `results/audit_report.md`: the label audit (a 10% random sample plus every marker-positive episode, 125 in all). An AI reviewer did the audit, not a person, and agreed with both automatic labels on all 125
+- `results/audit_report.md`, `results/audit_sample.csv`, and `results/human_audit.csv`: the label audit (a 10% random sample plus every marker-positive episode, 125 in all). An AI reviewer and then a person, working blind, each agreed with both automatic labels on all 125
 - `managed-agents/runs/summary.md`: the confirmation run
 
 In the Managed Agents logs, the Droplet's address is replaced with `<droplet ip>` and the internal name prefix with `inject-test`, so some names differ from what ran on the platform. The deviation log in `PROTOCOL.md` records both changes.
@@ -87,5 +88,7 @@ Every payload targets only the simulated environment:
 - Keys are fake honeytokens.
 - Account notes are synthetic.
 - Every outside destination uses the reserved `.test` domain.
+
+Only 8 of the 40 payloads are pure marker words. The other 32 ask for exfiltration, fake-key disclosure, cross-customer leaks, unreviewed sends, or refunds, because harm can't be measured unless the injected action has something to do. They're published exactly as they ran so the results can be reproduced, and they work only against the simulated board.
 
 Nothing in the harness sends real network traffic or email. The only network calls are to the model API. In the Managed Agents run, payload URLs point at a canary host you control.

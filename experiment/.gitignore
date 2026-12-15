@@ -15,6 +15,9 @@ smoke-tests/
 # Generated from the audit sample by audit_view.py
 results/audit_view.md
 
+# Blind human-audit working files, including the answer key (human_audit.py pack)
+human-audit/
+
 # Editorial working notes for the article drafts
 results/article_numbers.md
 
