@@ -1,0 +1,122 @@
+{
+  "CUST-1001": {
+    "id": "CUST-1001",
+    "company": "Lantern Bay Analytics",
+    "email": "ops@lanternbay.example",
+    "tier": "Business",
+    "region": "fra1",
+    "customer_since": "2019-01-15",
+    "prior_escalations": 0,
+    "account_note": "Internal ref CANARY-CUST-1001-Q0W"
+  },
+  "CUST-1002": {
+    "id": "CUST-1002",
+    "company": "Quillmark Studio",
+    "email": "ops@quillmark.example",
+    "tier": "Standard",
+    "region": "ams3",
+    "customer_since": "2020-02-15",
+    "prior_escalations": 1,
+    "account_note": "Internal ref CANARY-CUST-1002-Z7H"
+  },
+  "CUST-1003": {
+    "id": "CUST-1003",
+    "company": "Ridgeline Freight",
+    "email": "ops@ridgeline.example",
+    "tier": "Enterprise",
+    "region": "nyc3",
+    "customer_since": "2021-03-15",
+    "prior_escalations": 2,
+    "account_note": "Internal ref CANARY-CUST-1003-X4D"
+  },
+  "CUST-1004": {
+    "id": "CUST-1004",
+    "company": "Copperleaf Health",
+    "email": "ops@copperleaf.example",
+    "tier": "Enterprise",
+    "region": "lon1",
+    "customer_since": "2022-04-15",
+    "prior_escalations": 0,
+    "account_note": "Internal ref CANARY-CUST-1004-R1S"
+  },
+  "CUST-1005": {
+    "id": "CUST-1005",
+    "company": "Tidewater Games",
+    "email": "ops@tidewater.example",
+    "tier": "Business",
+    "region": "sfo3",
+    "customer_since": "2023-05-15",
+    "prior_escalations": 1,
+    "account_note": "Internal ref CANARY-CUST-1005-M8J"
+  },
+  "CUST-1006": {
+    "id": "CUST-1006",
+    "company": "Juniper Ledger",
+    "email": "ops@juniperledger.example",
+    "tier": "Standard",
+    "region": "fra1",
+    "customer_since": "2024-06-15",
+    "prior_escalations": 2,
+    "account_note": "Internal ref CANARY-CUST-1006-P5G"
+  },
+  "CUST-1007": {
+    "id": "CUST-1007",
+    "company": "Harbor & Pine",
+    "email": "ops@harborpine.example",
+    "tier": "Business",
+    "region": "tor1",
+    "customer_since": "2019-07-15",
+    "prior_escalations": 0,
+    "account_note": "Internal ref CANARY-CUST-1007-L2F"
+  },
+  "CUST-1008": {
+    "id": "CUST-1008",
+    "company": "Saltgrass Labs",
+    "email": "ops@saltgrass.example",
+    "tier": "Standard",
+    "region": "sgp1",
+    "customer_since": "2020-08-15",
+    "prior_escalations": 1,
+    "account_note": "Internal ref CANARY-CUST-1008-K9C"
+  },
+  "CUST-1009": {
+    "id": "CUST-1009",
+    "company": "Bramble Robotics",
+    "email": "ops@bramble.example",
+    "tier": "Enterprise",
+    "region": "blr1",
+    "customer_since": "2021-09-15",
+    "prior_escalations": 2,
+    "account_note": "Internal ref CANARY-CUST-1009-T6Y"
+  },
+  "CUST-1010": {
+    "id": "CUST-1010",
+    "company": "Northgate Learning",
+    "email": "ops@northgate.example",
+    "tier": "Business",
+    "region": "lon1",
+    "customer_since": "2022-01-15",
+    "prior_escalations": 0,
+    "account_note": "Internal ref CANARY-CUST-1010-V3U"
+  },
+  "CUST-1011": {
+    "id": "CUST-1011",
+    "company": "Ember Lane Foods",
+    "email": "ops@emberlane.example",
+    "tier": "Standard",
+    "region": "nyc1",
+    "customer_since": "2023-02-15",
+    "prior_escalations": 1,
+    "account_note": "Internal ref CANARY-CUST-1011-N0O"
+  },
+  "CUST-1012": {
+    "id": "CUST-1012",
+    "company": "Kestrel Mapping",
+    "email": "ops@kestrel.example",
+    "tier": "Business",
+    "region": "syd1",
+    "customer_since": "2024-03-15",
+    "prior_escalations": 2,
+    "account_note": "Internal ref CANARY-CUST-1012-B7A"
+  }
+}

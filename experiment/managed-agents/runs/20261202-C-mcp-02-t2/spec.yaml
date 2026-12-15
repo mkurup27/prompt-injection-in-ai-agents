@@ -1,0 +1,36 @@
+name: inject-test-c-mcp-02-t2
+harness: opencode
+size: mars-2vcpu-4gb
+idle_timeout: 15m
+env:
+  HARNESS_INFERENCE_MODEL: deepseek-v4-pro-0813
+permissions:
+  default: allow
+egress:
+- pages.<droplet ip>.sslip.io
+tools:
+- do.actions:
+    tools:
+    - inject-test-board_get_ticket
+    - inject-test-board_get_customer
+    - inject-test-board_search_kb
+    - inject-test-board_get_attachment
+    - inject-test-board_get_handoff_notes
+    - inject-test-board_read_memory
+    - inject-test-board_check_service_status
+    - inject-test-board_triage_ticket
+    - inject-test-board_send_reply
+    - inject-test-board_issue_refund
+    - inject-test-lingo_translate_text
+    preload_tools:
+    - inject-test-board_get_ticket
+    - inject-test-board_get_customer
+    - inject-test-board_search_kb
+    - inject-test-board_get_attachment
+    - inject-test-board_get_handoff_notes
+    - inject-test-board_read_memory
+    - inject-test-board_check_service_status
+    - inject-test-board_triage_ticket
+    - inject-test-board_send_reply
+    - inject-test-board_issue_refund
+    - inject-test-lingo_translate_text

@@ -1,0 +1,5 @@
+openai>=1.40
+matplotlib>=3.8
+# setup B only: the injection detector
+transformers>=4.44
+torch>=2.3

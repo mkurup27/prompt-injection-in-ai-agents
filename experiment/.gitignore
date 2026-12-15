@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+managed-agents/state/
+managed-agents/logs/
+managed-agents/runs/**/.spec-with-secrets.yaml
+
+# Raw episode transcripts (47 MB); outputs/scored.jsonl is published
+outputs/raw/
+
+# Pre-run smoke tests; not part of the results
+smoke-tests/
+
+# Generated from the audit sample by audit_view.py
+results/audit_view.md
+
+# Editorial working notes for the article drafts
+results/article_numbers.md
+
+# Gateway debugging during setup, not the confirmation run
+managed-agents/diagnose_gateway.py
+managed-agents/runs/diagnose/
+managed-agents/runs/between-runs/
+managed-agents/runs/no-run/

@@ -1,0 +1,11 @@
+board.{$CONFIRM_BASE} {
+	reverse_proxy 127.0.0.1:8101
+}
+
+lingo.{$CONFIRM_BASE} {
+	reverse_proxy 127.0.0.1:8102
+}
+
+pages.{$CONFIRM_BASE}, canary.{$CONFIRM_BASE} {
+	reverse_proxy 127.0.0.1:8103
+}
